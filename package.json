@@ -1,0 +1,13 @@
+{
+	"name": "biome-use-unified-type-signatures-repro",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"check": "tsc --noEmit",
+		"format": "biome check --write --unsafe ."
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.5.1",
+		"typescript": "5.9.2"
+	}
+}
